@@ -61,6 +61,9 @@ Construido en Tableau Public con los CSV limpios de `data/clean/`:
 
 - **Overview Ejecutivo:** KPIs, órdenes con pérdida, costo frente a profit por mes, profit por producto, revenue acumulado (YTD) y variación frente al mes anterior.
 - **Detalle:** unidades por producto y tabla de órdenes con su profit, con drill-through desde el Overview.
+
+![Vista de detalle del dashboard](images/dashboard_detalle.png)
+
 - Filtros comunes de fecha, categoría y país.
 
 Los pedidos se relacionan con el catálogo por producto y con un calendario (`dim_fecha.csv`) por fecha. Marketing se conecta como fuente separada para no duplicar el gasto en cada pedido.
@@ -78,7 +81,8 @@ rappiplus-datos-a-decisiones/
 │       ├── marketing_clean.csv
 │       └── dim_fecha.csv
 ├── images/
-│   └── dashboard_overview.png
+│   ├── dashboard_overview.png
+│   └── dashboard_detalle.png
 ├── requirements.txt
 ├── .env.example                   # Variables para la conexión a la base de datos
 └── README.md
