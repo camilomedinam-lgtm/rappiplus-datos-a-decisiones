@@ -61,11 +61,9 @@ Construido en Tableau Public con los CSV limpios de `data/clean/`:
 
 - **Overview Ejecutivo:** KPIs, órdenes con pérdida, costo frente a profit por mes, profit por producto, revenue acumulado (YTD) y variación frente al mes anterior.
 - **Detalle:** unidades por producto y tabla de órdenes con su profit, con drill-through desde el Overview.
-
 - Filtros comunes de fecha, categoría y país.
 
 ![Vista de detalle del dashboard](images/dashboard_detalle.png)
-
 
 Los pedidos se relacionan con el catálogo por producto y con un calendario (`dim_fecha.csv`) por fecha. Marketing se conecta como fuente separada para no duplicar el gasto en cada pedido.
 
